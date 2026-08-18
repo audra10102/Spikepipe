@@ -102,13 +102,11 @@ jupyter lab
 | Notebook | Description | Kernel |
 |---|---|---|
 | `artifact_browser_camb.ipynb` | Full preprocessing pipeline for Cambridge Neurotech probes | spikepipeAR |
-| `artifact_browser_npx.ipynb` | Full preprocessing pipeline for Neuropixels probes | spikepipeAR |
-| `artifact_browser_shortcut.ipynb` | Jump straight to artifact curation and export (run after full pipeline) | spikepipeAR |
-| `viewephys_browser.ipynb` | Viewephys artifact browser (alternative browser, Neuropixels only) | viewephys |
+| `artifact_browser_npx_v4.ipynb` | Full preprocessing pipeline for Neuropixels probes | spikepipeAR |
+| `artifact_browser_camb_v4_viewephys.ipynb` | Viewephys artifact browser (alternative browser, Neuropixels only) | viewephys |
 | `get_clip_csv_CAMB.ipynb` | Recover clip.csv for Cambridge Neurotech sessions | spikepipeAR |
 | `get_clip_csv_NPX.ipynb` | Recover clip.csv for Neuropixels sessions | spikepipeAR |
 | `export_to_ks.ipynb` | Export a single split directly to Kilosort format | spikepipeAR |
-| `unit_counts.ipynb` | Count good/MUA/noise/unsorted units after Kilosort + Phy curation | spikepipeAR |
 
 ---
 
