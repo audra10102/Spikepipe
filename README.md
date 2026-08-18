@@ -85,7 +85,7 @@ conda activate viewephys
 python -m ipykernel install --user --name viewephys --display-name "Python (viewephys)"
 ```
 
-The viewephys browser notebook (`viewephys_browser.ipynb`) should then be opened 
+The viewephys browser notebook (`artifact_browser_camb_v4_viewephys.ipynb`) should then be opened 
 with the `viewephys` kernel. All other notebooks use `spikepipeAR`.
 
 ## Step 7 — Launch Jupyter
