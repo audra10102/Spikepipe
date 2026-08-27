@@ -47,6 +47,10 @@ cd viewephys
 git checkout stim-viewer-2
 pip install -e ".[dev]" --no-deps
 cd ..
+
+# Install spikepipe
+cd (to wherever your spikepipe is installed)
+pip install -e .
 ```
 
 ---
