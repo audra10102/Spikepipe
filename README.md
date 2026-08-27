@@ -18,7 +18,7 @@ Open Anaconda Prompt and run:
 
 ```bash
 git clone https://github.com/audra10102/spikepipe.git
-cd spikepipe-pipeline
+cd spikepipe
 ```
 
 ---
