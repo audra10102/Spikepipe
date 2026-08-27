@@ -1,0 +1,7 @@
+n_chan_bin: 128
+highpass_cutoff: null
+templates_from_data: true
+nblocks: 0
+dminx: 37
+nearest_templates: 32
+bad_channels: ["A1", "A2", "B7"]

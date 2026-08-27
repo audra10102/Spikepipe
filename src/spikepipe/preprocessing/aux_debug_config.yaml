@@ -1,0 +1,10 @@
+raw_basedir: Y:/Edmund/Data/Touchscreen_pSWM/ephys/raw/
+anim_name: EC19
+session: 2025-10-19_11-19-44
+stream_id: 1
+experiment_id: null
+segment: 0
+output_basedir: Y:/Edmund/Data/Touchscreen_pSWM/ephys/processed
+trialnum_channel: ADC8
+fixdone_channel: ADC5
+debug_mode: True
