@@ -17,7 +17,7 @@ Preprocessing pipeline for electrophysiology data recorded with Cambridge Neurot
 Open Anaconda Prompt and run:
 
 ```bash
-git clone https://github.com/your-username/spikepipe-pipeline.git
+git clone https://github.com/audra10102/spikepipe.git
 cd spikepipe-pipeline
 ```
 
