@@ -91,8 +91,7 @@ with the `viewephys` kernel. All other notebooks use `spikepipeAR`.
 ## Step 7 — Launch Jupyter
 
 ```bash
-conda activate spikepipeAR
-jupyter lab
+jupyter notebook
 ```
 
 ---
